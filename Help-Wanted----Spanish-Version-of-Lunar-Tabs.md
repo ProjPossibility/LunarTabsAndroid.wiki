@@ -1,0 +1,1 @@
+We hear many requests for a Spanish version of Lunar Tabs. However, none of our core software team members has much fluency in Spanish. We are asking for volunteers to help translate our Android Strings.xml file to Spanish. If you are interested in helping, please email ptandon@projectpossibility.org
